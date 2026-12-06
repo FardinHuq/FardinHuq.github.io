@@ -607,7 +607,7 @@
           {
             "title": "Shobdomukur",
             "client": "Shobdomukur (E-Library, UK)",
-            "desc": "A bilingual (Bangla & English) e-library app for reading and discovering books on the go.",
+            "desc": "A bilingual (Bangla & English) e-library app where readers pay a monthly subscription to read and discover books on the go.",
             "tech": [
               "Laravel Blade",
               "Flutter",
@@ -620,7 +620,8 @@
             ],
             "video": "",
             "image": "assets/covers/shobdomukur.jpg",
-            "imageSource": "assets/covers/shobdomukur.jpg"
+            "imageSource": "assets/covers/shobdomukur.jpg",
+            "badge": "Subscription"
           },
           {
             "title": "CMP Speed Detection App",
