@@ -44,6 +44,8 @@
     'caseStudies.items.*.image': 'Full photo for this case study (shown whole, 16:9).',
     'caseStudies.items.*.sections.*.kind': 'Card style: problem (black), solution (white), role (yellow), challenge (dashed) or results (black with ticks).',
     'caseStudies.items.*.sections.*.points': 'One point per line. Start with **Label:** to make the first words bold.',
+    'projects.categories.*.projects.*.badge': 'Optional short tag, e.g. SaaS. Shows as a ★ badge on the picture and highlights the card in yellow. Leave empty for a normal card.',
+    'caseStudies.items.*.badge': 'Optional short tag, e.g. SaaS, shown on the case photo and its card.',
     'nav': 'Links to pages (about.html, projects.html, publications.html) or home sections (#experience, #contact).',
     'hero.bubble': 'A new line here becomes a line break in the bubble.',
     'projects.categories.*.projects.*.video': 'Paste a YouTube link or upload a video file. With no image set, the card shows this video’s thumbnail. Leave empty to hide the “Watch video” button.',

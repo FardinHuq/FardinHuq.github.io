@@ -196,11 +196,12 @@ function projects() {
   const cards = J.categories.map((c, ci) => c.projects.map((p, pi) => {
     n += 1;
     const img = projectThumb(p);
-    return `<article class="pj-card"${pi === 0 ? ` id="${slug(c.name)}"` : ''} data-cat="${ci}" data-slug="${slug(c.name)}" data-catname="${esc(c.name)}">
+    return `<article class="pj-card${p.badge ? ' is-featured' : ''}"${pi === 0 ? ` id="${slug(c.name)}"` : ''} data-cat="${ci}" data-slug="${slug(c.name)}" data-catname="${esc(c.name)}">
              <div class="pj-in">
               <div class="pj-thumb${img ? ' has-img' : ''}">
                 ${img}
                 <span class="pj-num" aria-hidden="true">${pad2(n)}</span>
+                ${p.badge ? `<span class="pj-badge">${esc(p.badge)}</span>` : ''}
                 ${p.video ? `<a class="pj-play" href="${esc(p.video)}" target="_blank" rel="noopener"><i aria-hidden="true">▶</i>Watch video</a>` : ''}
               </div>
               <div class="pj-body">
@@ -369,7 +370,7 @@ function caseStudiesGlimpse() {
       <ol class="cs-index">
         ${items.map((it, i) => `<li><a class="cs-file" href="case-studies.html#${slug(it.title)}">
           <span class="cs-file-pic"><img src="${esc(it.image)}" alt="" loading="lazy" decoding="async"></span>
-          <span class="cs-file-n">${pad2(i + 1)}</span>
+          <span class="cs-file-n">${pad2(i + 1)}</span>${it.badge ? `<span class="cs-file-b">${esc(it.badge)}</span>` : ''}
           <span class="cs-file-t">${esc(it.title)}</span>
           <span class="cs-file-go" aria-hidden="true">→</span>
         </a></li>`).join('\n        ')}
@@ -387,7 +388,7 @@ function caseStudiesPage() {
   const kindLabel = { problem: 'Problem', solution: 'Solution', role: 'My role', challenge: 'Challenge', results: 'Results' };
   const index = items.map((it, i) => `<li><a class="cs-file" href="#${slug(it.title)}">
           <span class="cs-file-pic"><img src="${esc(it.image)}" alt="" loading="lazy" decoding="async"></span>
-          <span class="cs-file-n">${pad2(i + 1)}</span>
+          <span class="cs-file-n">${pad2(i + 1)}</span>${it.badge ? `<span class="cs-file-b">${esc(it.badge)}</span>` : ''}
           <span class="cs-file-t">${esc(it.title)}</span>
           <span class="cs-file-go" aria-hidden="true">→</span>
         </a></li>`).join('\n        ');
@@ -414,6 +415,7 @@ function caseStudiesPage() {
           <figure class="cs-photo" data-reveal>
             <img src="${esc(it.image)}" alt="${esc(it.title)}" loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">
             <figcaption class="cs-tag">${esc(K.indexLabel || 'Case')} ${pad2(i + 1)}</figcaption>
+            ${it.badge ? `<span class="pj-badge cs-badge">${esc(it.badge)}</span>` : ''}
           </figure>
           <div class="cs-intro" data-reveal>
             <p class="cs-n" aria-hidden="true">${pad2(i + 1)}<small>/${pad2(items.length)}</small></p>

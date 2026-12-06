@@ -439,6 +439,25 @@
         "label": "Web",
         "projects": [
           {
+            "title": "Brand Review.AI",
+            "client": "Brand Review",
+            "desc": "SaaS platform that uses AI to check designs against brand and event guidelines, flagging off-brand colours, fonts and visuals in seconds.",
+            "tech": [
+              "SaaS",
+              "Python",
+              "AI / LLM"
+            ],
+            "role": [
+              "Researched AI models",
+              "Flagged risks & proposed fixes",
+              "Coordinated delivery"
+            ],
+            "video": "",
+            "image": "assets/covers/brand-review-ai.jpg",
+            "imageSource": "assets/covers/brand-review-ai.jpg",
+            "badge": "SaaS"
+          },
+          {
             "title": "The Financial Express",
             "client": "The Financial Express (News Website)",
             "desc": "News website for one of Bangladesh’s leading newspapers.",
@@ -491,24 +510,6 @@
             "video": "",
             "image": "assets/covers/chashi-nobanno-festival.jpg",
             "imageSource": "assets/covers/chashi-nobanno-festival.jpg"
-          },
-          {
-            "title": "Brand Review.AI",
-            "client": "Brand Review",
-            "desc": "AI tool that checks designs against brand and event guidelines by analysing colours, fonts and visuals.",
-            "tech": [
-              "Python",
-              "AI / LLM",
-              "Web"
-            ],
-            "role": [
-              "Researched AI models",
-              "Flagged risks & proposed fixes",
-              "Coordinated delivery"
-            ],
-            "video": "",
-            "image": "assets/covers/brand-review-ai.jpg",
-            "imageSource": "assets/covers/brand-review-ai.jpg"
           }
         ],
         "device": "web",
@@ -1164,7 +1165,7 @@
       },
       {
         "title": "Brand Review.AI",
-        "tagline": "Checking designs against brand guidelines automatically with AI.",
+        "tagline": "A SaaS platform that checks designs against brand guidelines automatically with AI.",
         "image": "assets/covers/brand-review-ai.jpg",
         "meta": [
           {
@@ -1190,7 +1191,7 @@
           {
             "kind": "solution",
             "heading": "The solution",
-            "body": "A web tool that uses AI to review a design and flag where it breaks the guidelines, covering:",
+            "body": "A SaaS web platform that uses AI to review a design and flag where it breaks the guidelines, covering:",
             "points": [
               "**Colours:** off-brand shades and palettes.",
               "**Fonts:** wrong typefaces or styles.",
@@ -1220,12 +1221,13 @@
             "heading": "Results",
             "body": "",
             "points": [
-              "Delivered a web tool that automates brand compliance checks.",
+              "Delivered a SaaS platform that automates brand compliance checks.",
               "Faster reviews, with fewer off-brand designs reaching publication."
             ]
           }
         ],
-        "short": "Brand Review"
+        "short": "Brand Review",
+        "badge": "SaaS"
       },
       {
         "title": "Combine Harvester Simulator",

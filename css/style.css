@@ -777,3 +777,12 @@ html.is-jumping body{visibility:hidden}
 .pj.is-anim .pj-thumb.has-img .pj-img{object-fit:contain;z-index:1}
 .pj.is-anim .pj-thumb{flex-basis:46%}
 .pj.is-anim .pj-desc{-webkit-line-clamp:2;flex:none}
+
+/* Featured project / case (e.g. SaaS): a badge on the picture and a yellow highlight on the card */
+.pj-badge{position:absolute;top:14px;right:14px;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:6px 12px 5px;border:2px solid #111111;border-radius:8px;background:#FFE14D;color:#111111;font-family:'Space Grotesk','Inter',sans-serif;font-weight:700;font-size:clamp(13px,1cqw,16px);letter-spacing:0.08em;text-transform:uppercase;box-shadow:3px 3px 0 #111111;transform:rotate(3deg)}
+.pj-badge::before{content:"★";font-size:0.9em}
+.pj-card.is-featured .pj-in{box-shadow:10px 10px 0 #FFE14D,10px 10px 0 2px #111111}
+.pj-card.is-featured:hover .pj-in{box-shadow:14px 14px 0 #FFE14D,14px 14px 0 2px #111111}
+.pj-card.is-featured .pj-title::after{content:"";display:inline-block;width:0.42em;height:0.42em;margin-left:0.35em;border-radius:50%;background:#FFE14D;border:2px solid #111111;vertical-align:0.12em}
+.cs-badge{top:16px;right:16px}
+.cs-file-b{position:absolute;top:8px;right:8px;font-family:'Space Grotesk','Inter',sans-serif;font-weight:700;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;background:#111111;color:#FFE14D;border-radius:6px;padding:3px 7px}
