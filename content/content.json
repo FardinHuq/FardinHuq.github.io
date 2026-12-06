@@ -525,11 +525,11 @@
           {
             "title": "CMP Fingerprint Matching Software",
             "client": "CMP",
-            "desc": "Fingerprint matching software that uses AI models to identify and verify prints, running on PC and on the web.",
+            "desc": "SaaS platform that uses AI models to identify and verify fingerprints, on the web and on PC.",
             "tech": [
+              "SaaS",
               "Node.js",
-              "AI models",
-              "PC & Web"
+              "AI models"
             ],
             "role": [
               "System requirements",
@@ -538,7 +538,8 @@
             ],
             "video": "",
             "image": "assets/covers/cmp-fingerprint-matching-software.jpg",
-            "imageSource": "assets/covers/cmp-fingerprint-matching-software.jpg"
+            "imageSource": "assets/covers/cmp-fingerprint-matching-software.jpg",
+            "badge": "SaaS"
           },
           {
             "title": "PWD BIMH",
@@ -1100,7 +1101,7 @@
     "items": [
       {
         "title": "CMP Fingerprint Matching Software",
-        "tagline": "AI-assisted fingerprint records, crime scene matching and suspect verification for the Corps of Military Police.",
+        "tagline": "A SaaS platform for AI-assisted fingerprint records, crime scene matching and suspect verification for the Corps of Military Police.",
         "image": "assets/covers/cmp-fingerprint-matching-software.jpg",
         "meta": [
           {
@@ -1126,7 +1127,7 @@
           {
             "kind": "solution",
             "heading": "The solution",
-            "body": "Software with three core functions:",
+            "body": "A SaaS platform, on the web and on PC, with three core functions:",
             "points": [
               "**Fingerprint records:** a central database of prints from individuals with prior offences and other persons of interest.",
               "**Crime scene matching:** latent prints lifted from a crime scene are searched against the database to find likely matches.",
@@ -1156,12 +1157,13 @@
             "heading": "Results",
             "body": "",
             "points": [
-              "Delivered fingerprint storage, matching and verification software for PC and web.",
+              "Delivered fingerprint storage, matching and verification as a SaaS platform for web and PC.",
               "Replaced manual comparison with AI-assisted matching."
             ]
           }
         ],
-        "short": "CMP"
+        "short": "CMP",
+        "badge": "SaaS"
       },
       {
         "title": "Brand Review.AI",
